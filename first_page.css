@@ -1,0 +1,32 @@
+.boy-outline {
+  filter:
+    drop-shadow(-1px 0 0 #0a84bf)
+    drop-shadow(1px 0 0 #0a84bf)
+    drop-shadow(0 -1px 0 #0a84bf)
+    drop-shadow(0 1px 0 #0a84bf)
+
+    drop-shadow(-2px 0 0 #0a84bf)
+    drop-shadow(2px 0 0 #0a84bf)
+    drop-shadow(0 -2px 0 #0a84bf)
+    drop-shadow(0 2px 0 #0a84bf)
+
+    drop-shadow(0 0 3px rgba(10,132,191,0.6));
+}
+
+
+.speech-bubble::after {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: 58%;
+
+  width: 0;
+  height: 0;
+
+  border-style: solid;
+  border-width: 6px 14px 10px 0;
+  border-color: transparent #DF0067 transparent transparent;
+
+  filter: drop-shadow(0 1px 0 rgba(0,0,0,0.05));
+}
+
